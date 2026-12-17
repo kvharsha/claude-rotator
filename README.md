@@ -80,3 +80,7 @@ python3 -m unittest discover -s tests -t . -b
 ```
 
 No test can show a real notification or dialog: the test package replaces the real `osascript` call and fails any test that reaches it.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
